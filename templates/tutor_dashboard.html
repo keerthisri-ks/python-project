@@ -2,13 +2,17 @@
 
 {% block content %}
 
-<h2>Tutor Dashboard 👨‍🏫</h2>
+<div class="dashboard-container">
 
-<p>Welcome, {{ session['name'] }}</p>
+    <h2 class="dashboard-title">Tutor Dashboard 👨‍🏫</h2>
 
-<ul>
-    <li><a href="/add-slot">Add Slot</a></li>
-    <li><a href="/my-slots">View My Slots</a></li>
-</ul>
+    <p class="welcome-text">Welcome! {{ session['name'] }}</p>
+
+    <ul class="menu-list">
+        <li><a href="/add-slot" class="menu-btn">Add Slot</a></li>
+        <li><a href="/my-slots" class="menu-btn">View My Slots</a></li>
+    </ul>
+
+</div>
 
 {% endblock %}

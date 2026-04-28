@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>All Tutors</h2>
+
+{% for tutor in tutors %}
+<div class="card">
+    <p><b>Name:</b> {{ tutor.name }}</p>
+    <p><b>Subject:</b> {{ tutor.subject }}</p>
+    <p><b>Experience:</b> {{ tutor.experience }}</p>
+    <p><b>Qualification:</b> {{ tutor.qualification }}</p>
+</div>
+{% endfor %}
+
+{% endblock %}

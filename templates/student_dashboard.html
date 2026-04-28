@@ -1,12 +1,18 @@
+{% extends 'base.html' %}
+
 {% block content %}
 
-<h2>Student Dashboard 🎓</h2>
+<div class="dashboard-container">
 
-<p>Welcome, {{ session['name'] }}</p>
+    <h2 class="dashboard-title">Student Dashboard 🎓</h2>
 
-<ul>
-    <li><a href="/all-slots">View Available Slots</a></li>
-    <li><a href="/my-bookings">My Bookings</a></li>
-</ul>
+    <p class="welcome-text">Welcome! {{ session['name'] }}</p>
+
+    <ul class="menu-list">
+        <li><a href="/all-slots" class="menu-btn">Book Slot</a></li>
+        <li><a href="/my-bookings" class="menu-btn">My Bookings</a></li>
+    </ul>
+
+</div>
 
 {% endblock %}
